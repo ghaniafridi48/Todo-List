@@ -15,3 +15,10 @@ export function addProject(title) {
     projects.push(project);
     return project;
 }
+
+export function moveTodo(todo, fromProject, toProject) {
+    if (fromProject.id === toProject.id) return;
+
+    removeTodoFromProject(todo, fromProject);
+    addTodoToProject(todo, toProject);
+}
