@@ -1,4 +1,4 @@
-function todo(title,description,dueDate,priority = 'medium') {
+export function todo(title,description,dueDate,priority = 'medium') {
     return {
         id: crypto.randomUUID(),
         title,
