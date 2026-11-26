@@ -9,3 +9,10 @@ export function addTodoToProject(todo , project ){
 export function removeTodoFromProject(todo, project) {
     project.todos = project.todos.filter(item => item.id !== todo.id);
 }
+
+export function moveTodo(todo, fromProject, toProject) {
+    if (fromProject.id === toProject.id) return;
+
+    removeTodoFromProject(todo, fromProject);
+    addTodoToProject(todo, toProject);
+}

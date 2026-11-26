@@ -16,9 +16,3 @@ export function addProject(title) {
     return project;
 }
 
-export function moveTodo(todo, fromProject, toProject) {
-    if (fromProject.id === toProject.id) return;
-
-    removeTodoFromProject(todo, fromProject);
-    addTodoToProject(todo, toProject);
-}
