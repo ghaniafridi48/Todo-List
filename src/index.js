@@ -8,5 +8,4 @@ if (projects.length === 0) {
     const defaultProject = addProject("Default");
     setCurrentProject(defaultProject);
 }
-
 renderProjects();

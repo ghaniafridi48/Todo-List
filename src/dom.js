@@ -1,4 +1,4 @@
-import { getCurrentProject , projects } from "./state.js";
+import { getCurrentProject , projects, setCurrentProject } from "./state.js";
 
 const sidebar = document.querySelector("#sidebar");
 
@@ -11,8 +11,11 @@ export function renderProjects() {
         if (project.id === getCurrentProject().id) {
             projectDiv.classList.add("active");
         }
+        projectDiv.addEventListener("click" , () => {
+            setCurrentProject(project);
+            renderProjects();
+        });
         sidebar.appendChild(projectDiv);
-
-    })
+    });
 
 }
