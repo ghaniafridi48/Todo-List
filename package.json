@@ -4,8 +4,10 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
-  },
+  "test": "echo \"Error: no test specified\" && exit 1",
+  "build": "webpack",
+  "dev": "webpack serve"
+},
   "repository": {
     "type": "git",
     "url": "git+https://github.com/ghaniafridi48/Todo-List.git"
